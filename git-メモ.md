@@ -22,3 +22,8 @@ fetch + merge  = pull<br>
 
 stash pop :　変更を戻す　カジュアルに使える<br>
 applyより（）<br>
+<br>
+<br>
+GitHub内のコードについて、<br>
+特定のコードの行リンクを張りたい場合は、<br>
+特定行の行番号を押す→三点リーダーを押す→Copy permalinkを押下したら、行リンクがコピーできる。
