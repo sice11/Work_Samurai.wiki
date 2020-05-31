@@ -27,4 +27,4 @@ applyより（）<br>
 GitHub内のコードについて、<br>
 特定のコードの行リンクを張りたい場合は、<br>
 特定行の行番号を押す→三点リーダーを押す→Copy permalinkを押下したら、行リンクがコピーできる。
-https://user-images.githubusercontent.com/61615289/83357226-0ad74480-a3a6-11ea-914c-cc9832ad3de9.png
+![format_html2](https://user-images.githubusercontent.com/61615289/83357226-0ad74480-a3a6-11ea-914c-cc9832ad3de9.png)
