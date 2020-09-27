@@ -38,3 +38,9 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
 ![無題_2](https://user-images.githubusercontent.com/61615289/94366170-2c0c2f80-0111-11eb-890d-b789503164e5.png)
+
+この時、変更を戻したかったのは、下記の二つのファイル<br>
+```
+modified:   db/migrate/20200906114220_create_users.rb
+deleted:    db/migrate/20200906114733_add_del_flg_to_users.rb
+```
