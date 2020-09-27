@@ -39,9 +39,45 @@ no changes added to commit (use "git add" and/or "git commit -a")
 ```
 ![無題_2](https://user-images.githubusercontent.com/61615289/94366170-2c0c2f80-0111-11eb-890d-b789503164e5.png)
 
-<h2>この時、変更を戻したかったのは、下記の二つのファイル</h2>
+<h3>この時、変更を戻したかったのは、下記の二つのファイル</h3>
 
 ```
 modified:   db/migrate/20200906114220_create_users.rb
 deleted:    db/migrate/20200906114733_add_del_flg_to_users.rb
 ```
+
+<h1>次に</h1>
+
+特定のファイルのみ変更前に戻したい場合は、
+```
+git restore ファイルディレクトリ
+```
+
+を行う。
+上記の場合だったら、
+```
+git restore db/migrate/20200906114733_add_del_flg_to_users.rb
+```
+といった感じに行う。
+
+すべての場合は
+```
+git restore .
+```
+
+と記述。
+
+<h1>最後に</h1>
+
+確認として、
+```
+git status
+```
+
+を実行。
+
+期待通りの動作ができて入れば問題なし。
+
+以下参照
+[【Git】あなたが知らない新コマンドswitch/restoreの世界にご招待](https://qiita.com/rebi/items/5a23f8cf904271bb5452)
+[git status -s でちょっと幸せになれる](https://qiita.com/tommy_aka_jps/items/af536a7c20747f99aa42)
