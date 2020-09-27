@@ -22,4 +22,19 @@ git status
 
 実行したら下記のように表示される。<br>
 （下図は編集/変更/削除を行った時のもの）
-![image](https://user-images.githubusercontent.com/61615289/94366129-e3ed0d00-0110-11eb-8ec6-519e361c524c.png)
+```
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   app/controllers/freewords_controller.rb
+        modified:   app/views/users/show.html.erb
+        modified:   db/migrate/20200906114220_create_users.rb
+        deleted:    db/migrate/20200906114733_add_del_flg_to_users.rb
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+![無題_2](https://user-images.githubusercontent.com/61615289/94366170-2c0c2f80-0111-11eb-890d-b789503164e5.png)
