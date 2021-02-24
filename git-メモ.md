@@ -16,7 +16,9 @@ head 最新の意<br>
 <br>
 
 リモートリポジトリで変更された内容をローカルに反映させる方法<br>
+
 1. pull<br>
+
 `git pull origin master`<br>
 
 2.fetch + merge<br>
