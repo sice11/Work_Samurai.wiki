@@ -15,6 +15,7 @@ head 最新の意<br>
 ハッシュ値<br>
 <br>
 
+
 fetch + merge  = pull<br>
 <br>
 <br>
