@@ -15,8 +15,13 @@ head 最新の意<br>
 ハッシュ値<br>
 <br>
 
+リモートリポジトリで変更された内容をローカルに反映させる方法<br>
+1. pull
+`git pull origin master`
+2fetch + merge<br>
+`git fetch origin master
 
-fetch + merge  = pull<br>
+git merge origin master`
 <br>
 <br>
 
