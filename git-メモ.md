@@ -19,9 +19,9 @@ head 最新の意<br>
 1. pull
 `git pull origin master`
 2fetch + merge<br>
-`git fetch origin master
+`git fetch origin master`
 
-git merge origin master`
+`git merge origin master`
 <br>
 <br>
 
